@@ -1,0 +1,20 @@
+{
+  "name": "deepserch-desktop",
+  "version": "1.1.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node fixtures.cjs && node build.cjs --check && node test.cjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "lucide-react": "1.96.0",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "private": true
+}

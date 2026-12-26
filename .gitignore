@@ -1,0 +1,14 @@
+node_modules/
+*.exe
+*.dll
+*.pdb
+*.tmp
+*.log
+.env
+.env.*
+provider.json
+notes/
+archived/
+webview/
+runtime/
+check-data/
